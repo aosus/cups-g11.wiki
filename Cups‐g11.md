@@ -1,6 +1,6 @@
 ## Cups-g11
 
-CPU: AMD EPYC™ 7702 (6 Threads)
+CPU: AMD EPYC™ 9634 (8 Threads)
 
 Arch: AMD64
 
